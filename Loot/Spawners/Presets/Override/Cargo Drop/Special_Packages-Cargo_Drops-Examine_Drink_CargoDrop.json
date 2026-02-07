@@ -1,0 +1,15 @@
+{
+	"FixedItems": [
+		"Coffee",
+		"Tea_Pack",
+		"Cream",
+		"Milk",
+		"ChocolateCandy_05",
+		"ChocolateCandy_05"
+	],
+	"ShouldApplyLocationSpecificDamageModifier": true,
+	"InitialDamage": 0,
+	"RandomDamage": 0,
+	"InitialUsage": 0,
+	"RandomUsage": 0
+}

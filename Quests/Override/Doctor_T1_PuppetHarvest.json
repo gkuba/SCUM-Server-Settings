@@ -1,0 +1,46 @@
+{
+  "AssociatedNpc": "Doctor",
+  "Tier": 1,
+  "Title": "Puppet Eye Harvest",
+  "Description": "The doctor needs fresh Puppet Eyes for experiments. Bring 5 from any Puppet.",
+  "TimeLimitHours": 12.0,
+  "RewardPool": [
+    {
+      "CurrencyNormal": 5000,
+      "Fame": 50,
+      "Skills": [
+        {
+          "Skill": "Medical",
+          "Experience": 500
+        }
+      ],
+      "TradeDeals": [
+        {
+          "Item": "Emergency_bandage_Big",
+          "Price": 0,
+          "Amount": 1,
+          "Fame": 0,
+          "AllowExcluded": true
+        }
+      ]
+    }
+  ],
+  "Conditions": [
+    {
+      "TrackingCaption": "Bring 5 Puppet Eyes to the doctor.",
+      "SequenceIndex": 0,
+      "CanBeAutoCompleted": true,
+      "Type": "Fetch",
+      "DisablePurchaseOfRequiredItems": true,
+      "PlayerKeepsItems": false,
+      "RequiredItems": [
+        {
+          "AcceptedItems": [
+            "Puppet_Eye"
+          ],
+          "RequiredNum": 5
+        }
+      ]
+    }
+  ]
+}

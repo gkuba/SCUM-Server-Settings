@@ -1,0 +1,42 @@
+{
+	"Items": [
+		{
+			"Rarity": "Uncommon",
+			"Id": "Baseball_Cap_04"
+		},
+		{
+			"Rarity": "Uncommon",
+			"Id": "Improvised_Bag_Small_01"
+		},
+		{
+			"Rarity": "Uncommon",
+			"Id": "Shemagh_Scarf_02"
+		},
+		{
+			"Rarity": "Uncommon",
+			"Id": "Inmate_pants"
+		},
+		{
+			"Rarity": "Uncommon",
+			"Id": "Boots_06_01"
+		},
+		{
+			"Rarity": "Uncommon",
+			"Id": "Medical_Glove_01"
+		},
+		{
+			"Rarity": "Uncommon",
+			"Id": "Vest_04"
+		}
+	],
+	"QuantityMin": 6,
+	"QuantityMax": 7,
+	"AllowDuplicates": false,
+	"ShouldFilterItemsByZone": false,
+	"ShouldApplyLocationSpecificProbabilityModifier": false,
+	"ShouldApplyLocationSpecificDamageModifier": false,
+	"InitialDamage": 25,
+	"RandomDamage": 30,
+	"InitialUsage": 0,
+	"RandomUsage": 20
+}

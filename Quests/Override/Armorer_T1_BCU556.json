@@ -1,0 +1,45 @@
+{
+  "AssociatedNpc": "Armorer",
+  "Tier": 1,
+  "Title": "BCU Chip: 5.56x45 Resupply",
+  "Description": "Exchange 2 BCU Chips for a free 5.56x45 ammo box – AR ready.",
+  "TimeLimitHours": 48.0,
+  "RewardPool": [
+    {
+      "Fame": 50,
+      "Skills": [
+        {
+          "Skill": "Rifles",
+          "Experience": 1000
+        }
+      ],
+      "TradeDeals": [
+        {
+          "Item": "Cal_5_56x45mm_Ammobox",
+          "Price": 0,
+          "Amount": 1,
+          "Fame": 0,
+          "AllowExcluded": true
+        }
+      ]
+    }
+  ],
+  "Conditions": [
+    {
+      "TrackingCaption": "Deliver 2 BCU Chips",
+      "SequenceIndex": 0,
+      "CanBeAutoCompleted": true,
+      "Type": "Fetch",
+      "DisablePurchaseOfRequiredItems": true,
+      "PlayerKeepsItems": false,
+      "RequiredItems": [
+        {
+          "AcceptedItems": [
+            "BCU_Chip"
+          ],
+          "RequiredNum": 2
+        }
+      ]
+    }
+  ]
+}

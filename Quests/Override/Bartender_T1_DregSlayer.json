@@ -1,0 +1,40 @@
+{
+  "AssociatedNpc": "Bartender",
+  "Tier": 1,
+  "Title": "Clear the Dreg Nest",
+  "Description": "Puppets infesting the bunker near C2. Kill 8 Dregs within 500m radius.",
+  "TimeLimitHours": 24.0,
+  "RewardPool": [
+    {
+      "CurrencyNormal": 5000,
+      "Fame": 50,
+      "Skills": [
+        {
+          "Skill": "Boxing",
+          "Experience": 1000
+        }
+      ],
+      "TradeDeals": [
+        {
+          "Item": "Energy_Drink_Red_Ghoul",
+          "Price": 10,
+          "Amount": 2,
+          "Fame": 0,
+          "AllowExcluded": true
+        }
+      ]
+    }
+  ],
+  "Conditions": [
+    {
+      "TrackingCaption": "Kill 8 Puppets",
+      "SequenceIndex": 0,
+      "CanBeAutoCompleted": false,
+      "Type": "Elimination",
+      "Amount": 8,
+      "TargetCharacters": [
+        "Puppet"
+      ]
+    }
+  ]
+}

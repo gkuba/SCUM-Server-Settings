@@ -1,0 +1,45 @@
+{
+  "AssociatedNpc": "Armorer",
+  "Tier": 1,
+  "Title": "BCU Chip: 9mm Resupply",
+  "Description": "Hand over 2 BCU Chips from fallen inmates for a free box of 9mm ammo.",
+  "TimeLimitHours": 48.0,
+  "RewardPool": [
+    {
+      "Fame": 50,
+      "Skills": [
+        {
+          "Skill": "Handgun",
+          "Experience": 1000
+        }
+      ],
+      "TradeDeals": [
+        {
+          "Item": "Cal_9mm_Ammobox",
+          "Price": 0,
+          "Amount": 1,
+          "Fame": 0,
+          "AllowExcluded": true
+        }
+      ]
+    }
+  ],
+  "Conditions": [
+    {
+      "TrackingCaption": "Deliver 2 BCU Chips",
+      "SequenceIndex": 0,
+      "CanBeAutoCompleted": true,
+      "Type": "Fetch",
+      "DisablePurchaseOfRequiredItems": true,
+      "PlayerKeepsItems": false,
+      "RequiredItems": [
+        {
+          "AcceptedItems": [
+            "BCU_Chip"
+          ],
+          "RequiredNum": 2
+        }
+      ]
+    }
+  ]
+}

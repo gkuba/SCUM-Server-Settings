@@ -1,0 +1,34 @@
+{
+	"Items": [
+		{
+			"Rarity": "Uncommon",
+			"Id": "Construction_Earmuffs_01"
+		},
+		{
+			"Rarity": "Uncommon",
+			"Id": "Leather_Backpack_01"
+		},
+		{
+			"Rarity": "Uncommon",
+			"Id": "Jock_Jacket_02"
+		},
+		{
+			"Rarity": "Uncommon",
+			"Id": "Tights_01_06"
+		},
+		{
+			"Rarity": "Uncommon",
+			"Id": "Boots_07_01"
+		}
+	],
+	"QuantityMin": 6,
+	"QuantityMax": 6,
+	"AllowDuplicates": false,
+	"ShouldFilterItemsByZone": false,
+	"ShouldApplyLocationSpecificProbabilityModifier": false,
+	"ShouldApplyLocationSpecificDamageModifier": false,
+	"InitialDamage": 20,
+	"RandomDamage": 30,
+	"InitialUsage": 0,
+	"RandomUsage": 20
+}

@@ -1,0 +1,42 @@
+{
+	"Items": [
+		{
+			"Rarity": "Uncommon",
+			"Id": "Boonie_Hat_01"
+		},
+		{
+			"Rarity": "Uncommon",
+			"Id": "Improvised_Bag_Small_01"
+		},
+		{
+			"Rarity": "Uncommon",
+			"Id": "Jersey_01"
+		},
+		{
+			"Rarity": "Uncommon",
+			"Id": "Shirt_03"
+		},
+		{
+			"Rarity": "Uncommon",
+			"Id": "Motorcycle_Pants_03"
+		},
+		{
+			"Rarity": "Uncommon",
+			"Id": "HighTop_Shoes"
+		},
+		{
+			"Rarity": "Uncommon",
+			"Id": "Improvised_Gloves"
+		}
+	],
+	"QuantityMin": 6,
+	"QuantityMax": 7,
+	"AllowDuplicates": false,
+	"ShouldFilterItemsByZone": false,
+	"ShouldApplyLocationSpecificProbabilityModifier": false,
+	"ShouldApplyLocationSpecificDamageModifier": false,
+	"InitialDamage": 25,
+	"RandomDamage": 30,
+	"InitialUsage": 0,
+	"RandomUsage": 20
+}

@@ -1,0 +1,32 @@
+{
+  "Notifications": [
+    {
+      "day": "Everyday",
+      "time": ["6:30", "19:30"],
+      "duration": 20,
+      "color": "255-165-0",
+      "message": "Server restart in 30 minutes!  Flying a plane? Look for a landing strip."
+    },
+    {
+      "day": "Everyday",
+      "time": ["6:50", "19:50"],
+      "duration": 20,
+      "color": "255-165-0",
+      "message": "Server restart in 10 minutes!  Current server time is #Time UTC. Stow away your items to prevent their despawn.  #NumPlayers players are online."
+    },
+    {
+      "day": "Everyday",
+      "time": ["6:55", "19:55"],
+      "duration": 20,
+      "color": "255-69-0",
+      "message": "Server restart in 5 minutes!  Park moving vehicles to prevent crashes."
+    },
+    {
+      "day": "Everyday",
+      "time": ["6:59", "19:59"],
+      "duration": 20,
+      "color": "255-0-0",
+      "message": "Server restart in 1 minute!  Quickly stow your items to prevent their despawn."
+    }
+  ]
+}

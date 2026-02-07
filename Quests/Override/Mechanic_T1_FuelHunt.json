@@ -1,0 +1,46 @@
+{
+  "AssociatedNpc": "Mechanic",
+  "Tier": 1,
+  "Title": "Fuel Pump Activation",
+  "Description": "Interact with fuel pumps at Gas Station A1 to siphon gas.",
+  "TimeLimitHours": 8.0,
+  "RewardPool": [
+    {
+      "CurrencyNormal": 10000,
+      "Fame": 100,
+      "Skills": [
+        {
+          "Skill": "Aviation",
+          "Experience": 700
+        }
+      ],
+      "TradeDeals": [
+        {
+          "Item": "Gasoline_Canister",
+          "Price": 300,
+          "Amount": 2,
+          "Fame": 0,
+          "AllowExcluded": true
+        }
+      ]
+    }
+  ],
+  "Conditions": [
+    {
+      "TrackingCaption": "Interact with fuel pumps at Gas Station A1 to siphon gas.",
+      "SequenceIndex": 0,
+      "CanBeAutoCompleted": true,
+      "Type": "Interaction",
+      "Locations": [
+        {
+          "FallbackTransform": "0,0,0|0,0,0|1,1,1",
+          "VisibleMesh": "/Engine/BasicShapes/Cube.Cube"
+        }
+      ],
+      "MinNeeded": 2,
+      "MaxNeeded": 2,
+      "SpawnOnlyNeeded": false,
+      "WorldMarkerShowDistance": 5
+    }
+  ]
+}

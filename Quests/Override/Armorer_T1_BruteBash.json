@@ -1,0 +1,54 @@
+{
+  "AssociatedNpc": "Armorer",
+  "Tier": 1,
+  "Title": "Puppet Teeth Bounty",
+  "Description": "Hunt 5 Puppets near D4 Airfield AND collect 20 of their teeth.",
+  "TimeLimitHours": 48.0,
+  "RewardPool": [
+    {
+      "CurrencyNormal": 20000,
+      "Fame": 250,
+      "TradeDeals": [
+        {
+          "Item": "1H_ImprovisedKnife",
+          "Price": 50,
+          "Amount": 1,
+          "Fame": 25,
+          "AllowExcluded": true
+        }
+      ]
+    }
+  ],
+  "Conditions": [
+    {
+      "TrackingCaption": "Fat Camp",
+      "SequenceIndex": 0,
+      "CanBeAutoCompleted": false,
+      "Type": "Elimination",
+      "Amount": 5,
+      "TargetCharacters": [
+        "BP_Zombie_Civilian_Fat_Male",
+        "BP_Zombie_Hospital_Fat",
+        "BP_Zombie_Nuclear_Fat_Female",
+        "BP_Zombie_Nuclear_Fat_Male",
+        "BP_Zombie_Police_Fat"
+      ]
+    },
+    {
+      "TrackingCaption": "String them Teeth!",
+      "SequenceIndex": 0,
+      "CanBeAutoCompleted": true,
+      "Type": "Fetch",
+      "DisablePurchaseOfRequiredItems": true,
+      "PlayerKeepsItems": false,
+      "RequiredItems": [
+        {
+          "AcceptedItems": [
+            "15_Teeth_Necklace"
+          ],
+          "RequiredNum": 1
+        }
+      ]
+    }
+  ]
+}

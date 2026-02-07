@@ -1,0 +1,30 @@
+{
+  "AssociatedNpc": "GeneralGoods",
+  "Tier": 1,
+  "Title": "Hidden Cache Raid",
+  "Description": "Interact with 3 supply caches hidden around B3 bunker.",
+  "TimeLimitHours": 6.0,
+  "Conditions": [
+    {
+      "Type": "Interaction",
+      "Mesh": "SupplyCache_Small",
+      "Locations": [
+        {
+            "FallbackTransform": "0,0,0|0,0,0|1,1,1",
+            "VisibleMesh": "/Engine/BasicShapes/Cube.Cube"
+        }
+      ],
+      "Amount": 3
+    }
+  ],
+  "Rewards": {
+    "Money": 8000,
+    "Fame": 80,
+    "SkillXP": [
+      {
+        "Skill": "Survival",
+        "Amount": 600
+      }
+    ]
+  }
+} 

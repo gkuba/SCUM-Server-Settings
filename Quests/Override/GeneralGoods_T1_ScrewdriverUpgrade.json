@@ -1,0 +1,46 @@
+{
+  "AssociatedNpc": "GeneralGoods",
+  "Tier": 1,
+  "Title": "Screwdriver Trade-Up",
+  "Description": "Got a bunch of flimsy small screwdrivers? Trade 6 in for a sturdy medium one!",
+  "TimeLimitHours": 24.0,
+  "RewardPool": [
+    {
+      "CurrencyNormal": 8000,
+      "Fame": 100,
+      "Skills": [
+        {
+          "Skill": "Thievery",
+          "Experience": 1000
+        }
+      ],
+      "TradeDeals": [
+        {
+          "Item": "Screwdriver",
+          "Price": 500,
+          "Amount": 1,
+          "Fame": 0,
+          "AllowExcluded": true
+        }
+      ]
+    }
+  ],
+  "Conditions": [
+    {
+      "TrackingCaption": "Deliver Red Screwdrivers",
+      "SequenceIndex": 0,
+      "CanBeAutoCompleted": true,
+      "Type": "Fetch",
+      "DisablePurchaseOfRequiredItems": true,
+      "PlayerKeepsItems": false,
+      "RequiredItems": [
+        {
+          "AcceptedItems": [
+            "Screwdriver_Small"
+          ],
+          "RequiredNum": 6
+        }
+      ]
+    }
+  ]
+}

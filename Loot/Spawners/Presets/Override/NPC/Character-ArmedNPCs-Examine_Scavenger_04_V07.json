@@ -1,0 +1,50 @@
+{
+	"Items": [
+		{
+			"Rarity": "Uncommon",
+			"Id": "WW2_German_Helmet_01"
+		},
+		{
+			"Rarity": "Uncommon",
+			"Id": "Halloween_Mask_Lecter_06"
+		},
+		{
+			"Rarity": "Uncommon",
+			"Id": "Improvised_Bulletproof_Armor"
+		},
+		{
+			"Rarity": "Uncommon",
+			"Id": "Negan_Jacket"
+		},
+		{
+			"Rarity": "Uncommon",
+			"Id": "Backpack_02_05"
+		},
+		{
+			"Rarity": "Uncommon",
+			"Id": "Working_pants_01_03"
+		},
+		{
+			"Rarity": "Uncommon",
+			"Id": "Tactical_Handgun_Holster_01"
+		},
+		{
+			"Rarity": "Uncommon",
+			"Id": "Waist_Bag_Small_03"
+		},
+		{
+			"Rarity": "Uncommon",
+			"Id": "MilitaryBoots_JNA"
+		}
+	],
+	"QuantityMin": 6,
+	"QuantityMax": 9,
+	"AllowDuplicates": false,
+	"ShouldFilterItemsByZone": false,
+	"ShouldApplyLocationSpecificProbabilityModifier": false,
+	"ShouldApplyLocationSpecificDamageModifier": false,
+	"InitialDamage": 15,
+	"RandomDamage": 30,
+	"InitialUsage": 0,
+	"RandomUsage": 20
+}

@@ -1,0 +1,50 @@
+{
+	"Items": [
+		{
+			"Rarity": "Uncommon",
+			"Id": "M1_Vietnam_Helmet"
+		},
+		{
+			"Rarity": "Uncommon",
+			"Id": "Shemagh_Scarf_08"
+		},
+		{
+			"Rarity": "Uncommon",
+			"Id": "Tactical_Sweater_06"
+		},
+		{
+			"Rarity": "Uncommon",
+			"Id": "Stabproof_Vest_01_01"
+		},
+		{
+			"Rarity": "Uncommon",
+			"Id": "Backpack_02_05"
+		},
+		{
+			"Rarity": "Uncommon",
+			"Id": "Waist_Bag_Small_02"
+		},
+		{
+			"Rarity": "Uncommon",
+			"Id": "Wool_Gloves_01_05"
+		},
+		{
+			"Rarity": "Uncommon",
+			"Id": "Construction_Pants_02"
+		},
+		{
+			"Rarity": "Uncommon",
+			"Id": "CombatBoots"
+		}
+	],
+	"QuantityMin": 6,
+	"QuantityMax": 9,
+	"AllowDuplicates": false,
+	"ShouldFilterItemsByZone": false,
+	"ShouldApplyLocationSpecificProbabilityModifier": false,
+	"ShouldApplyLocationSpecificDamageModifier": false,
+	"InitialDamage": 15,
+	"RandomDamage": 30,
+	"InitialUsage": 0,
+	"RandomUsage": 20
+}

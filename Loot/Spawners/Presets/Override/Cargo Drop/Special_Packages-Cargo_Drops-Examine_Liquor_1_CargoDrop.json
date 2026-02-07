@@ -1,0 +1,19 @@
+{
+	"FixedItems": [
+		"Kicmovaca",
+		"Party_Glasses_01",
+		"Birthday_Cap_01",
+		"Fireworks_Big",
+		"Fireworks_Small",
+		"Fireworks_Small",
+		"PenisWarmer_01",
+		"Rags",
+		"Rags",
+		"Rags"
+	],
+	"ShouldApplyLocationSpecificDamageModifier": true,
+	"InitialDamage": 0,
+	"RandomDamage": 0,
+	"InitialUsage": 0,
+	"RandomUsage": 0
+}

@@ -1,0 +1,65 @@
+{
+	"Items": [
+		{
+			"Rarity": "Uncommon",
+			"Ids": [
+				"Birthday_Cap_01",
+				"PenisWarmer_03"
+			]
+		},
+		{
+			"Rarity": "Uncommon",
+			"Id": "Sewing_kit"
+		},
+		{
+			"Rarity": "Uncommon",
+			"Id": "Magazine_UMP45"
+		},
+		{
+			"Rarity": "Uncommon",
+			"Id": "Magazine_MP5"
+		},
+		{
+			"Rarity": "Uncommon",
+			"Id": "Magazine_HS9"
+		},
+		{
+			"Rarity": "Uncommon",
+			"Id": "Magazine_AS_Val"
+		},
+		{
+			"Rarity": "Uncommon",
+			"Id": "Magazine_SF19"
+		},
+		{
+			"Rarity": "Uncommon",
+			"Id": "1H_Dildo"
+		},
+		{
+			"Rarity": "Uncommon",
+			"Id": "Magazine_MAC10"
+		},
+		{
+			"Rarity": "Uncommon",
+			"Id": "Harmonica"
+		},
+		{
+			"Rarity": "Rare",
+			"Id": "1H_Military_Survival_Knife"
+		},
+		{
+			"Rarity": "ExtremelyRare",
+			"Id": "Pheonix_Tear_Small"
+		}
+	],
+	"QuantityMin": 1,
+	"QuantityMax": 2,
+	"AllowDuplicates": false,
+	"ShouldFilterItemsByZone": false,
+	"ShouldApplyLocationSpecificProbabilityModifier": false,
+	"ShouldApplyLocationSpecificDamageModifier": false,
+	"InitialDamage": 0,
+	"RandomDamage": 0,
+	"InitialUsage": 0,
+	"RandomUsage": 0
+}

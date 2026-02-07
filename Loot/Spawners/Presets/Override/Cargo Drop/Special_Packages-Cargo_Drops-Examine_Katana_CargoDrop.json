@@ -1,0 +1,14 @@
+{
+	"FixedItems": [
+		"2H_Katana",
+		"Grinding_Stone_02",
+		"Rags",
+		"Rags",
+		"Rags"
+	],
+	"ShouldApplyLocationSpecificDamageModifier": true,
+	"InitialDamage": 0,
+	"RandomDamage": 0,
+	"InitialUsage": 0,
+	"RandomUsage": 0
+}

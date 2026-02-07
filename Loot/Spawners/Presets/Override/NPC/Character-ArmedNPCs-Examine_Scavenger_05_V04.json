@@ -1,0 +1,54 @@
+{
+	"Items": [
+		{
+			"Rarity": "Uncommon",
+			"Id": "Military_Beanie_01"
+		},
+		{
+			"Rarity": "Uncommon",
+			"Id": "Halloween_Mask_Smiley_08"
+		},
+		{
+			"Rarity": "Uncommon",
+			"Id": "Shemagh_Scarf_08"
+		},
+		{
+			"Rarity": "Uncommon",
+			"Id": "Bulletproof_Vest_01_03"
+		},
+		{
+			"Rarity": "Uncommon",
+			"Id": "Military_Backpack_03_05"
+		},
+		{
+			"Rarity": "Uncommon",
+			"Id": "Tactical_Jacket_01_02"
+		},
+		{
+			"Rarity": "Uncommon",
+			"Id": "Open_Finger_Gloves_05"
+		},
+		{
+			"Rarity": "Uncommon",
+			"Id": "Tactical_Handgun_Holster_01"
+		},
+		{
+			"Rarity": "Uncommon",
+			"Id": "Jeans_02_03"
+		},
+		{
+			"Rarity": "Uncommon",
+			"Id": "CombatBoots"
+		}
+	],
+	"QuantityMin": 6,
+	"QuantityMax": 10,
+	"AllowDuplicates": false,
+	"ShouldFilterItemsByZone": false,
+	"ShouldApplyLocationSpecificProbabilityModifier": false,
+	"ShouldApplyLocationSpecificDamageModifier": false,
+	"InitialDamage": 10,
+	"RandomDamage": 30,
+	"InitialUsage": 0,
+	"RandomUsage": 20
+}

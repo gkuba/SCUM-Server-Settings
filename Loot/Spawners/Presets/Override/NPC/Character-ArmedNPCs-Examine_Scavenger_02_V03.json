@@ -1,0 +1,38 @@
+{
+	"Items": [
+		{
+			"Rarity": "Uncommon",
+			"Id": "Round_Sunglasses"
+		},
+		{
+			"Rarity": "Uncommon",
+			"Id": "Improvised_Quiver_01"
+		},
+		{
+			"Rarity": "Uncommon",
+			"Id": "Jeans_Jersey_Jacket_01"
+		},
+		{
+			"Rarity": "Uncommon",
+			"Id": "Jeans_01_02"
+		},
+		{
+			"Rarity": "Uncommon",
+			"Id": "Sneakers_02_02"
+		},
+		{
+			"Rarity": "Uncommon",
+			"Id": "Wool_Gloves_01_07"
+		}
+	],
+	"QuantityMin": 6,
+	"QuantityMax": 6,
+	"AllowDuplicates": false,
+	"ShouldFilterItemsByZone": false,
+	"ShouldApplyLocationSpecificProbabilityModifier": false,
+	"ShouldApplyLocationSpecificDamageModifier": false,
+	"InitialDamage": 25,
+	"RandomDamage": 30,
+	"InitialUsage": 0,
+	"RandomUsage": 20
+}

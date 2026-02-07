@@ -1,0 +1,30 @@
+{
+	"Items": [
+		{
+			"Rarity": "Uncommon",
+			"Id": "Inmate_shirt_01"
+		},
+		{
+			"Rarity": "Uncommon",
+			"Id": "Tights_01_02"
+		},
+		{
+			"Rarity": "Uncommon",
+			"Id": "HighTop_Shoes"
+		},
+		{
+			"Rarity": "Uncommon",
+			"Id": "Driving_Gloves_01_03"
+		}
+	],
+	"QuantityMin": 6,
+	"QuantityMax": 6,
+	"AllowDuplicates": false,
+	"ShouldFilterItemsByZone": false,
+	"ShouldApplyLocationSpecificProbabilityModifier": false,
+	"ShouldApplyLocationSpecificDamageModifier": false,
+	"InitialDamage": 30,
+	"RandomDamage": 30,
+	"InitialUsage": 0,
+	"RandomUsage": 20
+}

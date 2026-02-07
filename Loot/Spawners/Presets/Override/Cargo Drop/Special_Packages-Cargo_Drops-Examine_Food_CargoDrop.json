@@ -1,0 +1,18 @@
+{
+	"FixedItems": [
+		"Rice",
+		"SeaSalt_01",
+		"BlackPepper",
+		"SoySauce",
+		"WhiteFlour",
+		"Sugar",
+		"VegetableOil",
+		"Vinegar",
+		"Pasta"
+	],
+	"ShouldApplyLocationSpecificDamageModifier": true,
+	"InitialDamage": 0,
+	"RandomDamage": 0,
+	"InitialUsage": 0,
+	"RandomUsage": 0
+}

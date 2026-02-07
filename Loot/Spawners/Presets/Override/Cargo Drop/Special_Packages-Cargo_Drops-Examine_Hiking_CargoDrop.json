@@ -1,0 +1,14 @@
+{
+	"FixedItems": [
+		"Hiking_Backpack_Tyrone",
+		"Hiking_Boots_03",
+		"Sexy_Jeans_Shorts_01",
+		"Tracksuit_Top_01",
+		"Beanie_01"
+	],
+	"ShouldApplyLocationSpecificDamageModifier": true,
+	"InitialDamage": 0,
+	"RandomDamage": 0,
+	"InitialUsage": 0,
+	"RandomUsage": 0
+}

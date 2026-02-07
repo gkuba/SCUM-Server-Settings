@@ -1,0 +1,33 @@
+{
+	"Nodes": [
+		{
+			"Rarity": "Common",
+			"Ids": [
+				"ItemLootTreeNodes.Military.Clothes.Feet.MilitaryBoots"
+			]
+		},
+		{
+			"Rarity": "Common",
+			"Ids": [
+				"ItemLootTreeNodes.Military.Gear.Armor.Helmets"
+			]
+		},
+		{
+			"Rarity": "Common",
+			"Ids": [
+				"ItemLootTreeNodes.Military.Gear.Armor.Vests"
+			]
+		}
+	],
+	"FixedItems": [
+		"1H_Military_Survival_Knife"
+	],
+	"QuantityMin": 3,
+	"QuantityMax": 3,
+	"AllowDuplicates": false,
+	"ShouldApplyLocationSpecificDamageModifier": true,
+	"InitialDamage": 0,
+	"RandomDamage": 0,
+	"InitialUsage": 0,
+	"RandomUsage": 0
+}
