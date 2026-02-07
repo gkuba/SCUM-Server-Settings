@@ -1,3 +1,37 @@
+---
+date: 2026-02-02 04:01
+tags: 
+cssclasses:
+---
+# AdminUsers.ini 
+
+Placing SteamIDs into this folder will give players admin rights, they will be able to execute basic commands. It’s also possible to give players access to additional commands by placing additional arguments in the brackets next to their SteamID.  
+Accessible arguments:  
+[SetGodMode] 
+Gives player access to the “#SetGodMode True/False” command, which enables or disables instant building.  
+
+[RestartServer] 
+Gives player access to the “#RestartServer pretty please” command, which will initiate a shutdown sequence of the server. 
+
+Example of adding a user to AdminUsers.ini  
+76561199637135087 <- admin commands  
+76561199637135087[SetGodMode] <- admin commands + setgodmode  
+76561199637135087[SetGodMode, RestartServer] <- admin commands + setgodmode + restartserver pretty please
+
+# EconomyOverride.json
+
+You can use the following site to update your EconomyOverride.json https://trader.scum-global.com
+
+# ExclusiveUsers.ini
+
+In this file, you are able to place SteamIDs of the players you want to have access to the server, any player that is not on this list will not have access to your server. This will become active only after you enter the first SteamID into the file. Use https://steamid.io/ to find your Steam64 ID
+# Loot Modifications
+
+This document goes over how to modify loot tables. 
+
+![[Loot Modification]]
+# Notifications.json
+
 SCUM now supports **server notifications** through a simple JSON file called _Notifications.json_. This lets you send scheduled messages to your players, such as restart warnings, reminders, or fun server tips.
 
 Similar to the [_RaidTimes.json_](https://www.gghost.games/knowledgebase/51/SCUM-Server-RaidTimes.json-Guide--How-to-Set-Raid-Times.html "SCUM RaidTimes.json") file, you must convert the local time you want to implement to UTC.
@@ -159,3 +193,14 @@ Below are the notification settings for official servers. These notifications w
 - Always make sure your JSON syntax is valid and that the desired local time has been correctly converted to UTC.
 - Test with a simple message before adding multiple entries.
 - Use placeholders to keep your messages dynamic and useful.
+
+# Quests
+
+This document goes over making custom quests for your server.
+
+![[Custom Quest Modification]]
+
+
+# ServerSettingsAdminUsers.ini
+
+In this file, you are able to give access to the in-game server settings configuration. All you will need to do is enter the SteamID into the file, after that, the specified player should have access to the in-game server settings. Use https://steamid.io/ to find your Steam64 ID
