@@ -1,8 +1,3 @@
----
-date: 2026-02-02 04:01
-tags: 
-cssclasses:
----
 # AdminUsers.ini 
 
 Placing SteamIDs into this folder will give players admin rights, they will be able to execute basic commands. It’s also possible to give players access to additional commands by placing additional arguments in the brackets next to their SteamID.  
@@ -28,8 +23,8 @@ In this file, you are able to place SteamIDs of the players you want to have acc
 # Loot Modifications
 
 This document goes over how to modify loot tables. 
+[Loot Modification](Loot%20Modification.md)
 
-![[Loot Modification]]
 # Notifications.json
 
 SCUM now supports **server notifications** through a simple JSON file called _Notifications.json_. This lets you send scheduled messages to your players, such as restart warnings, reminders, or fun server tips.
@@ -198,8 +193,7 @@ Below are the notification settings for official servers. These notifications w
 
 This document goes over making custom quests for your server.
 
-![[Custom Quest Modification]]
-
+[Custom Quest Modification](Custom%20Quest%20Modification)
 
 # ServerSettingsAdminUsers.ini
 
