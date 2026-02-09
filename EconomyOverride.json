@@ -34,7 +34,17 @@
           "available-after-sale-only": "false"
         }
       ],
-      "A_0_Trader": [],
+      "A_0_Trader": [
+        {
+          "tradeable-code": "BCU_Chip",
+          "base-purchase-price": "-1",
+          "base-sell-price": "500",
+          "delta-price": "-1.0",
+          "can-be-purchased": "false",
+          "required-famepoints": "-1",
+          "available-after-sale-only": "false"
+        }
+      ],
       "A_0_Saloon": [
         {
           "tradeable-code": "Aloe_Vera",
@@ -71,7 +81,17 @@
           "available-after-sale-only": "false"
         }
       ],
-      "B_4_Trader": [],
+      "B_4_Trader": [
+        {
+          "tradeable-code": "BCU_Chip",
+          "base-purchase-price": "-1",
+          "base-sell-price": "500",
+          "delta-price": "-1.0",
+          "can-be-purchased": "false",
+          "required-famepoints": "-1",
+          "available-after-sale-only": "false"
+        }
+      ],
       "B_4_Saloon": [
         {
           "tradeable-code": "Aloe_Vera",
@@ -108,7 +128,17 @@
           "available-after-sale-only": "false"
         }
       ],
-      "C_2_Trader": [],
+      "C_2_Trader": [
+        {
+          "tradeable-code": "BCU_Chip",
+          "base-purchase-price": "-1",
+          "base-sell-price": "500",
+          "delta-price": "-1.0",
+          "can-be-purchased": "false",
+          "required-famepoints": "-1",
+          "available-after-sale-only": "false"
+        }
+      ],
       "C_2_Saloon": [
         {
           "tradeable-code": "Aloe_Vera",
@@ -145,7 +175,17 @@
           "available-after-sale-only": "false"
         }
       ],
-      "Z_3_Trader": [],
+      "Z_3_Trader": [
+        {
+          "tradeable-code": "BCU_Chip",
+          "base-purchase-price": "-1",
+          "base-sell-price": "500",
+          "delta-price": "-1.0",
+          "can-be-purchased": "false",
+          "required-famepoints": "-1",
+          "available-after-sale-only": "false"
+        }
+      ],
       "Z_3_Saloon": [
         {
           "tradeable-code": "Aloe_Vera",
