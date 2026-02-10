@@ -1,0 +1,50 @@
+{
+  "AssociatedNpc": "Armorer",
+  "Tier": 1,
+  "Title": "Jammed, cursed, and rusted",
+  "Description": "The dealer bought a whole crate of weapons – and none of them fire. Either it was a nasty joke, or someone cleaned them in the dishwasher. You're supposed to get some basic parts so he can at least get one of them working again.",
+  "TimeLimitHours": 24.0,
+  "RewardPool": [
+    {
+      "CurrencyNormal": 800,
+      "Fame": 5,
+      "Skills": [
+        {
+          "Skill": "Handgun",
+          "Experience": 1800
+        }
+      ]
+    }
+  ],
+  "Conditions": [
+    {
+      "TrackingCaption": "Obtain weapon parts for any pistol",
+      "SequenceIndex": 0,
+      "CanBeAutoCompleted": false,
+      "Type": "Fetch",
+      "DisablePurchaseOfRequiredItems": true,
+      "PlayerKeepsItems": false,
+      "RequiredItems": [
+        {
+          "AcceptedItems": [
+            "Weapon_Parts_FlareGun",
+            "Weapon_Parts_Block21",
+            "Weapon_Parts_HS9",
+            "Weapon_Parts_Impro_Pistol",
+            "Weapon_Parts_Krueger",
+            "Weapon_Parts_SF19",
+            "Weapon_Parts_Peacekeeper38",
+            "Weapon_Parts_Judge44",
+            "Weapon_Parts_Serpent357",
+            "Weapon_Parts_M9",
+            "Weapon_Parts_Viper_M357",
+            "Weapon_Parts_M1911",
+            "Weapon_Parts_Deagle_357",
+            "Weapon_Parts_DEagle_50"
+          ],
+          "RequiredNum": 1
+        }
+      ]
+    }
+  ]
+}

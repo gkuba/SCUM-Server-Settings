@@ -1,0 +1,39 @@
+{
+  "AssociatedNpc": "GeneralGoods",
+  "Tier": 3,
+  "Title": "Party preparations",
+  "Description": "The shopkeeper was invited to a party, and everyone was supposed to bring something to keep everyone supplied. He was randomly assigned to be in charge of the smoking area. But he didn't want to bring just regular cigarettes...",
+  "TimeLimitHours": 48.0,
+  "RewardPool": [
+    {
+      "CurrencyNormal": 1800,
+      "Fame": 15,
+      "Skills": [
+        {
+          "Skill": "Farming",
+          "Experience": 5000
+        }
+      ]
+    }
+  ],
+  "Conditions": [
+    {
+      "TrackingCaption": "Get some joints",
+      "SequenceIndex": 0,
+      "CanBeAutoCompleted": false,
+      "Type": "Fetch",
+      "DisablePurchaseOfRequiredItems": true,
+      "PlayerKeepsItems": false,
+      "RequiredItems": [
+        {
+          "AcceptedItems": [
+            "Joint01",
+            "Spliff"
+          ],
+          "RequiredNum": 3,
+          "RandomAdditionalRequiredNum": 2
+        }
+      ]
+    }
+  ]
+}

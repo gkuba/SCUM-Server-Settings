@@ -1,0 +1,40 @@
+{
+  "AssociatedNpc": "Mechanic",
+  "Tier": 1,
+  "Title": "Tool migration",
+  "Description": "The mechanic lent his wrench to a colleague just for a minute—and it's now lost somewhere between the workshop, the bar, and the bunker. Get him a new tool, and he'll be eternally grateful!",
+  "TimeLimitHours": 24.0,
+  "RewardPool": [
+    {
+      "CurrencyNormal": 750,
+      "Fame": 5,
+      "Skills": [
+        {
+          "Skill": "Engineering",
+          "Experience": 2000
+        }
+      ]
+    }
+  ],
+  "Conditions": [
+    {
+      "TrackingCaption": "Obtain a toolbox with at least 10 other uses",
+      "SequenceIndex": 0,
+      "CanBeAutoCompleted": false,
+      "Type": "Fetch",
+      "DisablePurchaseOfRequiredItems": true,
+      "PlayerKeepsItems": false,
+      "RequiredItems": [
+        {
+          "AcceptedItems": [
+            "Improvised_Tool_Box",
+            "Tool_Box",
+            "Tool_Box_Small"
+          ],
+          "RequiredNum": 1,
+          "MinAcceptedItemUses": 10
+        }
+      ]
+    }
+  ]
+}

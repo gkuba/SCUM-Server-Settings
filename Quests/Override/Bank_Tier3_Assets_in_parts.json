@@ -1,0 +1,37 @@
+{
+  "AssociatedNpc": "Banker",
+  "Tier": 3,
+  "Title": "Assets in parts",
+  "Description": "The black market for car parts is booming – especially when the parts are still warm. The banker has found a buyer who's into Rager parts. He needs a passenger seat for his next date. Nobody cares where you get it. Just make sure it's scratch-free and no questions asked.",
+  "TimeLimitHours": 24.0,
+  "RewardPool": [
+    {
+      "CurrencyNormal": 1800,
+      "Fame": 15,
+      "Skills": [
+        {
+          "Skill": "Driving",
+          "Experience": 3500
+        }
+      ]
+    }
+  ],
+  "Conditions": [
+    {
+      "TrackingCaption": "Collect right front seat of a Rager",
+      "SequenceIndex": 0,
+      "CanBeAutoCompleted": true,
+      "Type": "Fetch",
+      "DisablePurchaseOfRequiredItems": true,
+      "PlayerKeepsItems": false,
+      "RequiredItems": [
+        {
+          "AcceptedItems": [
+            "Rager_Seat_FrontRight_Item"
+          ],
+          "RequiredNum": 1
+        }
+      ]
+    }
+  ]
+}

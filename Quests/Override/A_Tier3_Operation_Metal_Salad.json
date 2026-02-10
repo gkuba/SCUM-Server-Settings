@@ -1,0 +1,32 @@
+{
+  "AssociatedNpc": "Armorer",
+  "Tier": 3,
+  "Title": "Operation: Metal Salad",
+  "Description": "The arms dealer wants to know how much a human can truly achieve against a machine – purely scientifically, of course. Your task is to disable an active mech to demonstrate that precision and courage can still prevail against armor plating. And perhaps a touch of madness, too.",
+  "TimeLimitHours": 48.0,
+  "RewardPool": [
+    {
+      "CurrencyNormal": 6000,
+      "Fame": 15,
+      "Skills": [
+        {
+          "Skill": "Rifles",
+          "Experience": 10000
+        }
+      ]
+    }
+  ],
+  "Conditions": [
+    {
+      "TrackingCaption": "Take down a mech!",
+      "SequenceIndex": 0,
+      "CanBeAutoCompleted": true,
+      "Type": "Elimination",
+      "Amount": 1,
+      "TargetCharacters": [
+        "SentryOld",
+        "Sentry"
+      ]
+    }
+  ]
+}

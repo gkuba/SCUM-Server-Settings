@@ -1,0 +1,38 @@
+{
+  "AssociatedNpc": "Banker",
+  "Tier": 1,
+  "Title": "Bureaucracy and bloodstains",
+  "Description": "The banker wants to reconstruct last week's transactions – unfortunately, his documents were ruined by a blood-stained customer. Now he needs new paper for his next attempt at bookkeeping. And this time, please, without any traces of organs.",
+  "TimeLimitHours": 24.0,
+  "RewardPool": [
+    {
+      "CurrencyNormal": 450,
+      "Fame": 5,
+      "Skills": [
+        {
+          "Skill": "Survival",
+          "Experience": 1600
+        }
+      ]
+    }
+  ],
+  "Conditions": [
+    {
+      "TrackingCaption": "Collect a diary",
+      "SequenceIndex": 0,
+      "CanBeAutoCompleted": true,
+      "Type": "Fetch",
+      "DisablePurchaseOfRequiredItems": true,
+      "PlayerKeepsItems": false,
+      "RequiredItems": [
+        {
+          "AcceptedItems": [
+            "Diary"
+          ],
+          "RequiredNum": 1,
+          "MinAcceptedItemUses": 5
+        }
+      ]
+    }
+  ]
+}

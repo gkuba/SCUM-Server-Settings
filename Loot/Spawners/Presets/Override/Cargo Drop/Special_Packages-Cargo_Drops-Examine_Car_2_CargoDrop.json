@@ -1,9 +1,39 @@
 {
-	"FixedItems": [
-		"Car_Battery",
-		"Laika_Engine_Alternator_Item",
-		"Car_Repair_Kit"
+	"Nodes": [
+		{
+			"Rarity": "Uncommon",
+			"Ids": [
+				"ItemLootTreeNodes.Garage.Fishing.Rods"
+			]
+		},
+		{
+			"Rarity": "Uncommon",
+			"Ids": [
+				"ItemLootTreeNodes.Garage.Fishing.Reels"
+			]
+		},
+		{
+			"Rarity": "Uncommon",
+			"Ids": [
+				"ItemLootTreeNodes.Garage.Fishing.Nylon"
+			]
+		},
+		{
+			"Rarity": "Uncommon",
+			"Ids": [
+				"ItemLootTreeNodes.Garage.Fishing.Hooks"
+			]
+		},
+		{
+			"Rarity": "Uncommon",
+			"Ids": [
+				"ItemLootTreeNodes.Garage.Fishing.Floater"
+			]
+		}
 	],
+	"QuantityMin": 5,
+	"QuantityMax": 7,
+	"AllowDuplicates": false,
 	"ShouldApplyLocationSpecificDamageModifier": true,
 	"InitialDamage": 0,
 	"RandomDamage": 0,

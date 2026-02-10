@@ -1,0 +1,50 @@
+{
+  "AssociatedNpc": "Banker",
+  "Tier": 2,
+  "Title": "Signing under stress",
+  "Description": "The banker wants to sign a stack of promissory notes – in triplicate, of course. Unfortunately, all the usable pens have disappeared. You're supposed to get a complete writing set right away.",
+  "TimeLimitHours": 24.0,
+  "RewardPool": [
+    {
+      "CurrencyNormal": 1300,
+      "Fame": 10,
+      "Skills": [
+        {
+          "Skill": "Engineering",
+          "Experience": 2600
+        }
+      ]
+    }
+  ],
+  "Conditions": [
+    {
+      "TrackingCaption": "Collect Pen, Paper and Magnifying Glass",
+      "SequenceIndex": 0,
+      "CanBeAutoCompleted": true,
+      "Type": "Fetch",
+      "DisablePurchaseOfRequiredItems": true,
+      "PlayerKeepsItems": false,
+      "RequiredItems": [
+        {
+          "AcceptedItems": [
+            "Pen"
+          ],
+          "RequiredNum": 1
+        },
+        {
+          "AcceptedItems": [
+            "Paper"
+          ],
+          "RequiredNum": 1
+        },
+        {
+          "AcceptedItems": [
+            "Magnifying_Glass",
+            "Magnifying_Glass1"
+          ],
+          "RequiredNum": 1
+        }
+      ]
+    }
+  ]
+}

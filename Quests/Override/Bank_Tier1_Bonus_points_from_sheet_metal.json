@@ -1,0 +1,50 @@
+{
+  "AssociatedNpc": "Banker",
+  "Tier": 1,
+  "Title": "Bonus points from sheet metal",
+  "Description": "The banker has introduced a reward system: anyone who brings in scrap metal gets a receipt. Anyone with three receipts gets to vent to the bartender. The catch? There aren't any receipts yet – but he's currently testing whether empty cans will do. You could also use them to catch the tears. So, let's go.",
+  "TimeLimitHours": 24.0,
+  "RewardPool": [
+    {
+      "CurrencyNormal": 400,
+      "Fame": 5,
+      "Skills": [
+        {
+          "Skill": "Awareness",
+          "Experience": 1200
+        }
+      ]
+    }
+  ],
+  "Conditions": [
+    {
+      "TrackingCaption": "Bring the banker a can of food.",
+      "SequenceIndex": 0,
+      "CanBeAutoCompleted": true,
+      "Type": "Fetch",
+      "DisablePurchaseOfRequiredItems": true,
+      "PlayerKeepsItems": false,
+      "RequiredItems": [
+        {
+          "AcceptedItems": [
+            "Canned_Corn",
+            "Canned_Tuna",
+            "CannedCatfood",
+            "CannedDogFood",
+            "CannedFruitCocktail",
+            "CannedGoulash",
+            "CannedPeach",
+            "CannedPear",
+            "CannedPeas",
+            "CannedSardine",
+            "CannedSardine_Deluxe",
+            "CannedSeafoodMix",
+            "CannedSpaghetti"
+          ],
+          "RequiredNum": 1,
+          "MinAcceptedItemUses": 1
+        }
+      ]
+    }
+  ]
+}

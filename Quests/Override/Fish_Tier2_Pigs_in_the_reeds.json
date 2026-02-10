@@ -1,0 +1,31 @@
+{
+  "AssociatedNpc": "Harbourmaster",
+  "Tier": 2,
+  "Title": "Pigs in the reeds",
+  "Description": "A wild boar regularly hangs around the best fishing spots – and not only is it scaring away the fish, but it's also stolen two buckets. The fisherman has had enough. You're supposed to reduce the population. And you'd better not bring back any mess.",
+  "TimeLimitHours": 48.0,
+  "RewardPool": [
+    {
+      "CurrencyNormal": 1500,
+      "Fame": 10,
+      "Skills": [
+        {
+          "Skill": "Archery",
+          "Experience": 3000
+        }
+      ]
+    }
+  ],
+  "Conditions": [
+    {
+      "TrackingCaption": "Kill a wild boar",
+      "SequenceIndex": 0,
+      "CanBeAutoCompleted": true,
+      "Type": "Elimination",
+      "Amount": 1,
+      "TargetCharacters": [
+        "BP_Boar"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "AssociatedNpc": "Harbourmaster",
+  "Tier": 3,
+  "Title": "A master's tool",
+  "Description": "Rumors are circulating that a professional fishing rod has been abandoned somewhere along the coast – forgotten in a box, lost in a boat, or simply dropped by someone who doesn't deserve it. The fisherman wants it. And you get to search for it.",
+  "TimeLimitHours": 24.0,
+  "RewardPool": [
+    {
+      "CurrencyNormal": 2000,
+      "Fame": 15,
+      "Skills": [
+        {
+          "Skill": "Awareness",
+          "Experience": 3500
+        }
+      ]
+    }
+  ],
+  "Conditions": [
+    {
+      "TrackingCaption": "Bring a professional fishing rod and a ReelPro",
+      "SequenceIndex": 0,
+      "CanBeAutoCompleted": true,
+      "Type": "Fetch",
+      "DisablePurchaseOfRequiredItems": true,
+      "PlayerKeepsItems": false,
+      "RequiredItems": [
+        {
+          "AcceptedItems": [
+            "FishingRod",
+            "FishingRod_A",
+            "FishingRod_B"
+          ],
+          "RequiredNum": 1
+        },
+        {
+          "AcceptedItems": [
+            "FishingReelPro"
+          ],
+          "RequiredNum": 1
+        }
+      ]
+    }
+  ]
+}

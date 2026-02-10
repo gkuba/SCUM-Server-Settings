@@ -1,0 +1,41 @@
+{
+  "AssociatedNpc": "Bartender",
+  "Tier": 1,
+  "Title": "Chewing gum in a whiskey glass",
+  "Description": "Someone spat their chewing gum into every damn glass. The bartender's had enough. She's only going to serve drinks in sealable plastic bottles from now on – but she's even run out of those. Bring more before she resorts to the shotgun.",
+  "TimeLimitHours": 24.0,
+  "RewardPool": [
+    {
+      "CurrencyNormal": 520,
+      "Fame": 5,
+      "Skills": [
+        {
+          "Skill": "Survival",
+          "Experience": 1800
+        }
+      ]
+    }
+  ],
+  "Conditions": [
+    {
+      "TrackingCaption": "Collect plastic bottles",
+      "SequenceIndex": 0,
+      "CanBeAutoCompleted": false,
+      "Type": "Fetch",
+      "DisablePurchaseOfRequiredItems": true,
+      "PlayerKeepsItems": false,
+      "RequiredItems": [
+        {
+          "AcceptedItems": [
+            "PETBottle01",
+            "PETBottle02",
+            "PETBottle03",
+            "PETBottle04",
+            "Water_05l"
+          ],
+          "RequiredNum": 3
+        }
+      ]
+    }
+  ]
+}

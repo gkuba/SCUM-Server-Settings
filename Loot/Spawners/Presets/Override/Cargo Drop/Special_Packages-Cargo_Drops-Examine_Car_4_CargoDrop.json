@@ -1,9 +1,19 @@
 {
+	"Nodes": [
+		{
+			"Rarity": "Uncommon",
+			"Ids": [
+				"ItemLootTreeNodes.Garage.VehicleAttachments.Pneumatics"
+			]
+		}
+	],
 	"FixedItems": [
 		"Gasoline_Canister",
-		"Car_Battery",
-		"Car_Radio_Item"
+		"Car_Repair_Kit"
 	],
+	"QuantityMin": 1,
+	"QuantityMax": 1,
+	"AllowDuplicates": false,
 	"ShouldApplyLocationSpecificDamageModifier": true,
 	"InitialDamage": 0,
 	"RandomDamage": 0,

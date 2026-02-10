@@ -1,0 +1,45 @@
+{
+  "AssociatedNpc": "Mechanic",
+  "Tier": 2,
+  "Title": "Oil was struck",
+  "Description": "Even though the vehicles on the island aren't exactly in the best condition and rarely have a full service history, oil changes are sometimes essential. However, oil filters are in short supply and deliveries are infrequent. If you can procure three oil filters, the mechanic is willing to reward you and offer you a good deal on a jack.",
+  "TimeLimitHours": 24.0,
+  "RewardPool": [
+    {
+      "CurrencyNormal": 1350,
+      "Fame": 10,
+      "Skills": [
+        {
+          "Skill": "Driving",
+          "Experience": 3000
+        }
+      ],
+      "TradeDeals": [
+        {
+          "Item": "Car_Jack",
+          "Price": 350,
+          "Amount": 1,
+          "Fame": 0
+        }
+      ]
+    }
+  ],
+  "Conditions": [
+    {
+      "TrackingCaption": "Collect 3 oil filters",
+      "SequenceIndex": 0,
+      "CanBeAutoCompleted": false,
+      "Type": "Fetch",
+      "DisablePurchaseOfRequiredItems": true,
+      "PlayerKeepsItems": false,
+      "RequiredItems": [
+        {
+          "AcceptedItems": [
+            "Oil_Filter"
+          ],
+          "RequiredNum": 3
+        }
+      ]
+    }
+  ]
+}

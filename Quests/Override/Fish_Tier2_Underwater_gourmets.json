@@ -1,0 +1,39 @@
+{
+  "AssociatedNpc": "Harbourmaster",
+  "Tier": 2,
+  "Title": "Underwater gourmets",
+  "Description": "A dubious gourmet customer sent the fisherman a strange wish list. No ordinary fish—only the best, he said. Whether the guy was actually cooking or preparing some kind of ritual, nobody really wanted to know. You collect the ingredients—and ask no questions. He has practically everything he needs, except for one saltwater fish.",
+  "TimeLimitHours": 24.0,
+  "RewardPool": [
+    {
+      "CurrencyNormal": 1300,
+      "Fame": 10,
+      "Skills": [
+        {
+          "Skill": "Cooking",
+          "Experience": 2700
+        }
+      ]
+    }
+  ],
+  "Conditions": [
+    {
+      "TrackingCaption": "Catch a Dentex, an Orata or a Tuna",
+      "SequenceIndex": 0,
+      "CanBeAutoCompleted": true,
+      "Type": "Fetch",
+      "DisablePurchaseOfRequiredItems": true,
+      "PlayerKeepsItems": false,
+      "RequiredItems": [
+        {
+          "AcceptedItems": [
+            "Fish_Dentex",
+            "Fish_Orata",
+            "Fish_Tuna"
+          ],
+          "RequiredNum": 1
+        }
+      ]
+    }
+  ]
+}

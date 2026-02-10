@@ -1,0 +1,38 @@
+{
+  "AssociatedNpc": "Bartender",
+  "Tier": 2,
+  "Title": "What's that glittering in my drink?",
+  "Description": "A guest suddenly started whistling like a teapot while drinking. It turned out someone had been using metal arrowheads as ice cubes. The bartender wants to introduce this idea as a new reusable ice cube substitute – and you get to go looking for them.",
+  "TimeLimitHours": 24.0,
+  "RewardPool": [
+    {
+      "CurrencyNormal": 1050,
+      "Fame": 10,
+      "Skills": [
+        {
+          "Skill": "Archery",
+          "Experience": 2300
+        }
+      ]
+    }
+  ],
+  "Conditions": [
+    {
+      "TrackingCaption": "Collect or craft metal arrow tips",
+      "SequenceIndex": 0,
+      "CanBeAutoCompleted": true,
+      "Type": "Fetch",
+      "DisablePurchaseOfRequiredItems": true,
+      "PlayerKeepsItems": false,
+      "RequiredItems": [
+        {
+          "AcceptedItems": [
+            "Bundle_Of_Metal_Tips"
+          ],
+          "RequiredNum": 2,
+          "MinAcceptedItemUses": 5
+        }
+      ]
+    }
+  ]
+}

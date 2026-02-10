@@ -1,0 +1,40 @@
+{
+  "AssociatedNpc": "Doctor",
+  "Tier": 1,
+  "Title": "The cough starts at three",
+  "Description": "Someone's got an upset stomach, twisted their leg, and is coughing up blood—all at the same time. The doctor? He's playing cards with the mechanic and observing the symptoms from afar. So it's your turn. Good luck. Or write a will.",
+  "TimeLimitHours": 24.0,
+  "RewardPool": [
+    {
+      "CurrencyNormal": 450,
+      "Fame": 5,
+      "Skills": [
+        {
+          "Skill": "Medical",
+          "Experience": 1800
+        }
+      ]
+    }
+  ],
+  "Conditions": [
+    {
+      "TrackingCaption": "Collect 1x Activated Charcoal",
+      "SequenceIndex": 0,
+      "CanBeAutoCompleted": false,
+      "Type": "Fetch",
+      "DisablePurchaseOfRequiredItems": true,
+      "PlayerKeepsItems": false,
+      "RequiredItems": [
+        {
+          "AcceptedItems": [
+            "ActivatedCharcoal_03",
+            "ActivatedCharcoal_02",
+            "ActivatedCharcoal_01"
+          ],
+          "RequiredNum": 1,
+          "MinAcceptedItemUses": 1
+        }
+      ]
+    }
+  ]
+}

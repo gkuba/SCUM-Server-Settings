@@ -1,0 +1,57 @@
+{
+  "AssociatedNpc": "Banker",
+  "Tier": 3,
+  "Title": "Blood money",
+  "Description": "Not every payment is made in cash. Some debts are settled in pain. The banker has a deal with a few people who prefer trophies to bank accounts. Your job? Get some... macabre valuables. No questions asked. Just deliver.",
+  "TimeLimitHours": 24.0,
+  "RewardPool": [
+    {
+      "CurrencyNormal": 2000,
+      "Fame": 15,
+      "Skills": [
+        {
+          "Skill": "Thievery",
+          "Experience": 4000
+        }
+      ]
+    }
+  ],
+  "Conditions": [
+    {
+      "TrackingCaption": "Collect ear-necklace, human teeth, human skin and puppet eyes",
+      "SequenceIndex": 0,
+      "CanBeAutoCompleted": true,
+      "Type": "Fetch",
+      "DisablePurchaseOfRequiredItems": true,
+      "PlayerKeepsItems": false,
+      "RequiredItems": [
+        {
+          "AcceptedItems": [
+            "2_pieces_Ear_Necklace",
+            "4_pieces_Ear_Necklace",
+            "6_pieces_Ear_Necklace"
+          ],
+          "RequiredNum": 1
+        },
+        {
+          "AcceptedItems": [
+            "Human_Teeth"
+          ],
+          "RequiredNum": 1
+        },
+        {
+          "AcceptedItems": [
+            "Human_Skin"
+          ],
+          "RequiredNum": 1
+        },
+        {
+          "AcceptedItems": [
+            "Puppet_Eye"
+          ],
+          "RequiredNum": 2
+        }
+      ]
+    }
+  ]
+}

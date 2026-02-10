@@ -1,0 +1,41 @@
+{
+  "AssociatedNpc": "Armorer",
+  "Tier": 2,
+  "Title": "The hunting exam",
+  "Description": "The arms dealer wants to prove himself – with an impressive hunting success. You're supposed to kill a wild animal for him so he can later claim it was his own kill. Morally questionable? Yes. But the pay is good.",
+  "TimeLimitHours": 24.0,
+  "RewardPool": [
+    {
+      "CurrencyNormal": 1350,
+      "Fame": 10,
+      "Skills": [
+        {
+          "Skill": "Cooking",
+          "Experience": 2400
+        }
+      ]
+    }
+  ],
+  "Conditions": [
+    {
+      "TrackingCaption": "Kill an animal with a weapon of your choice.",
+      "SequenceIndex": 0,
+      "CanBeAutoCompleted": true,
+      "Type": "Elimination",
+      "Amount": 1,
+      "TargetCharacters": [
+        "BP_Bear2",
+        "BP_Crow",
+        "BP_Seagull",
+        "BP_Boar",
+        "BP_Chicken",
+        "BP_Deer2",
+        "BP_Donkey2",
+        "BP_Goat2",
+        "BP_Horse2",
+        "BP_Rabbit2",
+        "BP_Wolf3"
+      ]
+    }
+  ]
+}

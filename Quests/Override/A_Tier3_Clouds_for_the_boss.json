@@ -1,0 +1,48 @@
+{
+  "AssociatedNpc": "Armorer",
+  "Tier": 3,
+  "Title": "Clouds for the boss",
+  "Description": "The arms dealer wants to make a bigger impression at the next Outpost meeting than usual. He has an idea: Someone throws a few smoke grenades, and then he emerges from the smoke cloud wearing sunglasses. The whole thing should be accompanied by cool music. He'll pay well if you can get everything quickly.",
+  "TimeLimitHours": 24.0,
+  "RewardPool": [
+    {
+      "CurrencyNormal": 2800,
+      "Fame": 15,
+      "Skills": [
+        {
+          "Skill": "Demolition",
+          "Experience": 3333
+        }
+      ]
+    }
+  ],
+  "Conditions": [
+    {
+      "TrackingCaption": "Get two smoke grenades and something to play music. A boombox or a radio should do.",
+      "SequenceIndex": 0,
+      "CanBeAutoCompleted": false,
+      "Type": "Fetch",
+      "DisablePurchaseOfRequiredItems": true,
+      "PlayerKeepsItems": false,
+      "RequiredItems": [
+        {
+          "AcceptedItems": [
+            "Smoke_Grenade",
+            "Smoke_Grenade_Green",
+            "Smoke_Grenade_Red",
+            "Smoke_Grenade_Violet",
+            "Smoke_Grenade_Yellow"
+          ],
+          "RequiredNum": 2
+        },
+        {
+          "AcceptedItems": [
+            "BoomBox_01",
+            "Radio"
+          ],
+          "RequiredNum": 1
+        }
+      ]
+    }
+  ]
+}

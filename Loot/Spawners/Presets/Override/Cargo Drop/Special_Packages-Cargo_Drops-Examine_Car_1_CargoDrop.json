@@ -2,7 +2,7 @@
 	"FixedItems": [
 		"Car_Repair_Kit",
 		"Car_Jack",
-		"Gasoline_Canister"
+		"Gasoline_Canister_Small"
 	],
 	"ShouldApplyLocationSpecificDamageModifier": true,
 	"InitialDamage": 0,

@@ -1,0 +1,73 @@
+{
+  "AssociatedNpc": "Mechanic",
+  "Tier": 3,
+  "Title": "It only shines for me",
+  "Description": "Among all the rusty junk in the old scrapyard lies a piece of metal that, for some inexplicable reason, is sacred to the mechanic. He claims to have used it to repair a car, rescue a dog, and scare off an idiot—all in the same day. Now it's gone. You're supposed to find it. And no, it doesn't look like any other bent piece of sheet metal—you'll recognize it.",
+  "TimeLimitHours": 24.0,
+  "RewardPool": [
+    {
+      "CurrencyNormal": 2500,
+      "Fame": 15,
+      "Skills": [
+        {
+          "Skill": "Endurance",
+          "Experience": 2700
+        }
+      ]
+    }
+  ],
+  "Conditions": [
+    {
+      "TrackingCaption": "Go to the old junkyard and find the piece of metal",
+      "SequenceIndex": 0,
+      "CanBeAutoCompleted": true,
+      "Type": "Interaction",
+      "Locations": [
+        {
+          "AnchorMesh": "/Game/ConZ_Files/Maps/The_Island/B_0_Junkyard_01.B_0_Junkyard_01:PersistentLevel.SM_ScrapPile_31.StaticMeshComponent0",
+          "FallbackTransform": "-871871.937500,-197627.750000,20196.000000|0.000000,16.284578,0.000000|3.001000,3.001000,2.506000",
+          "VisibleMesh": "/Game/ConZ_Files/Models/Buildings/Junkyard/Scrap_Piles/SM_Metal_Scrap_Pile_01_Detailed.SM_Metal_Scrap_Pile_01_Detailed",
+          "Instance": 1
+        },
+        {
+          "AnchorMesh": "/Game/ConZ_Files/Maps/The_Island/B_0_Junkyard_01.B_0_Junkyard_01:PersistentLevel.SM_ScrapPile_32.StaticMeshComponent0",
+          "FallbackTransform": "-865202.562500,-197822.250000,20200.007812|0.000000,0.273604,0.000000|2.105991,2.329444,1.626314",
+          "VisibleMesh": "/Game/ConZ_Files/Models/Buildings/Junkyard/Scrap_Piles/SM_Metal_Scrap_Pile_01_Detailed.SM_Metal_Scrap_Pile_01_Detailed",
+          "Instance": 1
+        },
+        {
+          "AnchorMesh": "/Game/ConZ_Files/Maps/The_Island/B_0_Junkyard_01.B_0_Junkyard_01:PersistentLevel.SM_ScrapPile_9.StaticMeshComponent0",
+          "FallbackTransform": "-869033.500000,-189455.500000,20200.007812|0.000000,-56.898018,0.000000|3.001000,3.416238,2.506000",
+          "VisibleMesh": "/Game/ConZ_Files/Models/Buildings/Junkyard/Scrap_Piles/SM_Metal_Scrap_Pile_01_Detailed.SM_Metal_Scrap_Pile_01_Detailed",
+          "Instance": 1
+        },
+        {
+          "AnchorMesh": "/Game/ConZ_Files/Maps/The_Island/B_0_Junkyard_02.B_0_Junkyard_02:PersistentLevel.SM_ScrapPile_49.StaticMeshComponent0",
+          "FallbackTransform": "-869221.812500,-179370.250000,20358.046875|0.231769,-169.190857,4.599953|2.328711,2.833472,2.120210",
+          "VisibleMesh": "/Game/ConZ_Files/Models/Buildings/Junkyard/Scrap_Piles/SM_Metal_Scrap_Pile_01_Detailed.SM_Metal_Scrap_Pile_01_Detailed",
+          "Instance": 2
+        },
+        {
+          "AnchorMesh": "/Game/ConZ_Files/Maps/The_Island/B_0_Junkyard_02.B_0_Junkyard_02:PersistentLevel.SM_ScrapPile_60.StaticMeshComponent0",
+          "FallbackTransform": "-867126.312500,-171544.625000,21400.867188|-4.052515,-26.418438,-8.129404|2.328711,2.833472,2.120210",
+          "VisibleMesh": "/Game/ConZ_Files/Models/Buildings/Junkyard/Scrap_Piles/SM_Metal_Scrap_Pile_01_Detailed.SM_Metal_Scrap_Pile_01_Detailed",
+          "Instance": 2
+        }
+      ],
+      "MinNeeded": 5,
+      "MaxNeeded": 5,
+      "SpawnOnlyNeeded": true,
+      "WorldMarkerShowDistance": 0,
+      "LocationsShownOnMap": [
+        {
+          "Location": {
+            "X": -868531.312,
+            "Y": -188816.719,
+            "Z": 20791.957
+          },
+          "SizeFactor": 2.2
+        }
+      ]
+    }
+  ]
+}

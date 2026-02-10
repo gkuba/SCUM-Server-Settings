@@ -1,0 +1,84 @@
+{
+  "AssociatedNpc": "Armorer",
+  "Tier": 1,
+  "Title": "Aiming is a skill that needs to be learned",
+  "Description": "A few beginners are practicing shooting – unfortunately without targets. The gun dealer wants to spruce up the training area before there are more complaints about shots hitting trees.",
+  "TimeLimitHours": 24.0,
+  "RewardPool": [
+    {
+      "CurrencyNormal": 600,
+      "Fame": 5,
+      "Skills": [
+        {
+          "Skill": "Engineering",
+          "Experience": 2000
+        }
+      ]
+    }
+  ],
+  "Conditions": [
+    {
+      "TrackingCaption": "Gather the materials for a new target. A can of paint and a bundle of boards should suffice.",
+      "SequenceIndex": 0,
+      "CanBeAutoCompleted": false,
+      "Type": "Fetch",
+      "DisablePurchaseOfRequiredItems": true,
+      "PlayerKeepsItems": false,
+      "RequiredItems": [
+        {
+          "AcceptedItems": [
+            "ColorCan_AmberYellow",
+            "ColorCan_BaronBrown",
+            "ColorCan_Black",
+            "ColorCan_BrownRed",
+            "ColorCan_BrownYellow",
+            "ColorCan_CandyPink",
+            "ColorCan_CherryRed",
+            "ColorCan_ColdCyan",
+            "ColorCan_ColdGrey",
+            "ColorCan_CottonCandy",
+            "ColorCan_DarkBrown",
+            "ColorCan_DarkGreen",
+            "ColorCan_DarkGrey",
+            "ColorCan_DarkUrban",
+            "ColorCan_DeepOrange",
+            "ColorCan_EarthGreen",
+            "ColorCan_EarthGrey",
+            "ColorCan_EarthRed",
+            "ColorCan_EarthYellow",
+            "ColorCan_FireEngineRed",
+            "ColorCan_FlatBrown",
+            "ColorCan_FlatGrey",
+            "ColorCan_FlatWhite",
+            "ColorCan_ForestGreen",
+            "ColorCan_GalaxyBlue",
+            "ColorCan_GalaxyGrey",
+            "ColorCan_GalaxyWhite",
+            "ColorCan_GreenCyan",
+            "ColorCan_HazyPurple",
+            "ColorCan_LightBrown",
+            "ColorCan_LightUrban",
+            "ColorCan_LimeGreen",
+            "ColorCan_NavyBlue",
+            "ColorCan_NavyGrey",
+            "ColorCan_NavyWhite",
+            "ColorCan_PoliceBlue",
+            "ColorCan_RedChocolate",
+            "ColorCan_RedGrey",
+            "ColorCan_SnowWhite",
+            "ColorCan_VelvetBrown",
+            "ColorCan_WarmGrey"
+          ],
+          "RequiredNum": 1,
+          "MinAcceptedItemUses": 1
+        },
+        {
+          "AcceptedItems": [
+            "Wooden_Plank"
+          ],
+          "RequiredNum": 3
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "AssociatedNpc": "Bartender",
+  "Tier": 3,
+  "Title": "Drunken supply line",
+  "Description": "The bartender secretly smuggled liquor from a TEC1 complex through an old maintenance line. The system has collapsed—literally. You're supposed to crawl through the irradiated area, find the access point, and see if there's any liquid left. And she doesn't mean your brain.",
+  "TimeLimitHours": 24.0,
+  "RewardPool": [
+    {
+      "CurrencyNormal": 2600,
+      "Fame": 15,
+      "Skills": [
+        {
+          "Skill": "Survival",
+          "Experience": 4000
+        }
+      ]
+    }
+  ],
+  "Conditions": [
+    {
+      "TrackingCaption": "Examine the irradiated alcohol tank",
+      "SequenceIndex": 0,
+      "CanBeAutoCompleted": false,
+      "Type": "Interaction",
+      "Locations": [
+        {
+          "AnchorMesh": "/Game/ConZ_Files/Maps/The_Island/AbandonedCity_PripyatLike/C_0_AbandonedCity_13a_FireStation_Ext.C_0_AbandonedCity_13a_FireStation_Ext:PersistentLevel.BP_Water_Silo_2.StaticMesh",
+          "FallbackTransform": "-819166.125000,128633.031250,42620.000000|0.000000,-50.000160,0.000000|1.001000,1.001000,1.001000",
+          "VisibleMesh": "/Game/ConZ_Files/Models/Objects/Outdoor/Quarry/Water_Silo/SM_Water_Silo.SM_Water_Silo",
+          "Instance": 2
+        }
+      ],
+      "MinNeeded": 1,
+      "MaxNeeded": 1,
+      "SpawnOnlyNeeded": true,
+      "WorldMarkerShowDistance": 100,
+      "LocationsShownOnMap": [
+        {
+          "Location": {
+            "X": -819044.438,
+            "Y": 128685.109,
+            "Z": 42728.145
+          },
+          "SizeFactor": 0.2
+        }
+      ]
+    }
+  ]
+}

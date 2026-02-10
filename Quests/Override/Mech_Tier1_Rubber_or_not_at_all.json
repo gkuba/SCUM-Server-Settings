@@ -1,0 +1,51 @@
+{
+  "AssociatedNpc": "Mechanic",
+  "Tier": 1,
+  "Title": "Rubber or not at all",
+  "Description": "The mechanic wants to fit a spare tire – but not just any tire, one that hasn't already seen three zombie sets of teeth and a wrench. You're supposed to find a halfway decent tire before he sells the customer a wheelbarrow instead.",
+  "TimeLimitHours": 24.0,
+  "RewardPool": [
+    {
+      "CurrencyNormal": 600,
+      "Fame": 5,
+      "Skills": [
+        {
+          "Skill": "Driving",
+          "Experience": 2000
+        }
+      ]
+    }
+  ],
+  "Conditions": [
+    {
+      "TrackingCaption": "Collect any one wheel and bring it back to the dealer",
+      "SequenceIndex": 0,
+      "CanBeAutoCompleted": false,
+      "Type": "Fetch",
+      "DisablePurchaseOfRequiredItems": true,
+      "PlayerKeepsItems": false,
+      "RequiredItems": [
+        {
+          "AcceptedItems": [
+            "Bicycle_Wheel_54_622_Item",
+            "Bicycle_Wheel_60_622_Item",
+            "Cruiser_Wheel_155_66_R17",
+            "Cruiser_Wheel_188_53_R17",
+            "Dirtbike_Front_Wheel_Cover_Item",
+            "Dirtbike_Wheel_110_80_R19_Item",
+            "Dirtbike_Wheel_90_90_R21_Item",
+            "Improvised_Wheel",
+            "SportBike_Wheel_100_90_R18_Item",
+            "SportBike_Wheel_90_90_R18_Item",
+            "Wheel_155_R65_Item",
+            "Wheel_205_80_R12_Item",
+            "Wheel_255_55_R16_Item",
+            "Wheel_265_60_R18_Item",
+            "Wheel_6x16_Item"
+          ],
+          "RequiredNum": 1
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "AssociatedNpc": "Harbourmaster",
+  "Tier": 1,
+  "Title": "DIY or go home",
+  "Description": "A real angler doesn't wait – he builds. The fisherman wants to know if you've got what it takes or if you're just talking the talk. Show him you can make it without a shop or luxuries. Wood, wire, patience – and in the end, there it is: your first homemade fishing rod.",
+  "TimeLimitHours": 24.0,
+  "RewardPool": [
+    {
+      "CurrencyNormal": 450,
+      "Fame": 5,
+      "Skills": [
+        {
+          "Skill": "Survival",
+          "Experience": 1400
+        }
+      ]
+    }
+  ],
+  "Conditions": [
+    {
+      "TrackingCaption": "Craft an Improvised fishing rod",
+      "SequenceIndex": 0,
+      "CanBeAutoCompleted": true,
+      "Type": "Fetch",
+      "DisablePurchaseOfRequiredItems": true,
+      "PlayerKeepsItems": false,
+      "RequiredItems": [
+        {
+          "AcceptedItems": [
+            "ImprovisedFishingRod"
+          ],
+          "RequiredNum": 1
+        }
+      ]
+    }
+  ]
+}

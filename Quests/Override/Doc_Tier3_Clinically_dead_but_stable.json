@@ -1,0 +1,49 @@
+{
+  "AssociatedNpc": "Doctor",
+  "Tier": 3,
+  "Title": "Clinically dead, but stable",
+  "Description": "A shootout in the south has left several bodies in its wake—and one of them is still breathing. Somewhere. The doc says with the right equipment, they might be able to save something. Or at least seal the wound properly. Get the gear. And best not to bring any new patients.",
+  "TimeLimitHours": 48.0,
+  "RewardPool": [
+    {
+      "CurrencyNormal": 5000,
+      "Fame": 15,
+      "Skills": [
+        {
+          "Skill": "Medical",
+          "Experience": 4200
+        }
+      ]
+    }
+  ],
+  "Conditions": [
+    {
+      "TrackingCaption": "Collect Phoenix Tears",
+      "SequenceIndex": 0,
+      "CanBeAutoCompleted": true,
+      "Type": "Fetch",
+      "DisablePurchaseOfRequiredItems": true,
+      "PlayerKeepsItems": true,
+      "RequiredItems": [
+        {
+          "AcceptedItems": [
+            "Phoenix_Tears",
+            "Phoenix_Tears_Small"
+          ],
+          "RequiredNum": 1,
+          "MinAcceptedItemUses": 1
+        }
+      ]
+    },
+    {
+      "TrackingCaption": "Kill 5 Puppets",
+      "SequenceIndex": 0,
+      "CanBeAutoCompleted": true,
+      "Type": "Elimination",
+      "Amount": 5,
+      "TargetCharacters": [
+        "Puppet"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "AssociatedNpc": "Banker",
+  "Tier": 2,
+  "Title": "Island-style debt collection",
+  "Description": "A debtor tried to pay his account fees with Monopoly money. The banker temporarily froze his account – which on the island means he became a zombie. But that's not enough for the banker. He wants to make sure the debtor is completely wiped out.",
+  "TimeLimitHours": 24.0,
+  "RewardPool": [
+    {
+      "CurrencyNormal": 1150,
+      "Fame": 10,
+      "Skills": [
+        {
+          "Skill": "Boxing",
+          "Experience": 2300
+        }
+      ]
+    }
+  ],
+  "Conditions": [
+    {
+      "TrackingCaption": "Kill Puppets",
+      "SequenceIndex": 0,
+      "CanBeAutoCompleted": false,
+      "Type": "Elimination",
+      "Amount": 10,
+      "TargetCharacters": [
+        "Puppet"
+      ]
+    }
+  ]
+}

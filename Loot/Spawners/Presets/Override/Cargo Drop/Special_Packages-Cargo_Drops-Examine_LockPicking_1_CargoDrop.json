@@ -2,7 +2,16 @@
 	"FixedItems": [
 		"Screwdriver_Small",
 		"Screwdriver_Small",
-		"Bobby_Pin_Package",
+		"Improvised_Lockpick",
+		"Improvised_Lockpick",
+		"Improvised_Lockpick",
+		"Improvised_Lockpick",
+		"Improvised_Lockpick",
+		"Improvised_Lockpick",
+		"Improvised_Lockpick",
+		"Improvised_Lockpick",
+		"Improvised_Lockpick",
+		"Improvised_Lockpick",
 		"1H_Crowbar"
 	],
 	"ShouldApplyLocationSpecificDamageModifier": true,

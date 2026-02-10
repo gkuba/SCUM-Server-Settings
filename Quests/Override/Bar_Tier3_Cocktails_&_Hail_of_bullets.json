@@ -1,0 +1,75 @@
+{
+  "AssociatedNpc": "Bartender",
+  "Tier": 3,
+  "Title": "Cocktails & Hail of Bullets",
+  "Description": "The bartender once received a delivery of some really fine spirits… unfortunately, by drone. It flew straight into a contaminated military base – according to her, a “minor navigation issue.” She wants to know if the crate is still there. Or at least if the smell of tequila is still there.",
+  "TimeLimitHours": 24.0,
+  "RewardPool": [
+    {
+      "CurrencyNormal": 2800,
+      "Fame": 15,
+      "Skills": [
+        {
+          "Skill": "Stealth",
+          "Experience": 3500
+        }
+      ],
+      "TradeDeals": [
+        {
+          "Item": "Tequila",
+          "Price": 50,
+          "Amount": 1,
+          "Fame": 15,
+          "AllowExcluded": true
+        }
+      ]
+    }
+  ],
+  "Conditions": [
+    {
+      "TrackingCaption": "Examine the crate in the military camp",
+      "SequenceIndex": 0,
+      "CanBeAutoCompleted": true,
+      "Type": "Interaction",
+      "Locations": [
+        {
+          "AnchorMesh": "/Game/ConZ_Files/Maps/The_Island/B_3_Military_base_01.B_3_Military_base_01:PersistentLevel.SM_Crate_02_A_Military24.StaticMeshComponent0",
+          "FallbackTransform": "249833.875000,-34325.234375,24092.628906|0.000000,53.485905,0.000000|1.001000,1.001000,1.001000",
+          "VisibleMesh": "/Game/ConZ_Files/Models/Objects/Outdoor/Crate/SM_Crate_02_A_Military.SM_Crate_02_A_Military",
+          "Instance": 1
+        }
+      ],
+      "MinNeeded": 1,
+      "MaxNeeded": 1,
+      "SpawnOnlyNeeded": true,
+      "WorldMarkerShowDistance": 100,
+      "LocationsShownOnMap": [
+        {
+          "Location": {
+            "X": 249851.469,
+            "Y": -34528.523,
+            "Z": 24184.779
+          },
+          "SizeFactor": 0.2
+        }
+      ]
+    },
+    {
+      "TrackingCaption": "Collect a bottle of Tequila",
+      "SequenceIndex": 1,
+      "CanBeAutoCompleted": false,
+      "Type": "Fetch",
+      "DisablePurchaseOfRequiredItems": true,
+      "PlayerKeepsItems": false,
+      "RequiredItems": [
+        {
+          "AcceptedItems": [
+            "Tequila"
+          ],
+          "RequiredNum": 1,
+          "MinAcceptedItemUses": 1
+        }
+      ]
+    }
+  ]
+}

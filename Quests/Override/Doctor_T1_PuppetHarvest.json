@@ -3,7 +3,7 @@
   "Tier": 1,
   "Title": "Puppet Eye Harvest",
   "Description": "The doctor needs fresh Puppet Eyes for experiments. Bring 5 from any Puppet.",
-  "TimeLimitHours": 12.0,
+  "TimeLimitHours": 24.0,
   "RewardPool": [
     {
       "CurrencyNormal": 5000,

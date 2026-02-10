@@ -1,0 +1,65 @@
+{
+  "AssociatedNpc": "Harbourmaster",
+  "Tier": 3,
+  "Title": "The Big Catch",
+  "Description": "Legend tells of an ancient fellow—gigantic, scarred all over his body, with a fin as long as a forearm. The fisherman calls him the Old Man. No one has ever caught him. But his tracks are there… and you're supposed to preserve them. For the story. Or the pot.",
+  "TimeLimitHours": 24.0,
+  "RewardPool": [
+    {
+      "CurrencyNormal": 2100,
+      "Fame": 15,
+      "Skills": [
+        {
+          "Skill": "Survival",
+          "Experience": 3800
+        }
+      ]
+    }
+  ],
+  "Conditions": [
+    {
+      "TrackingCaption": "Investigate the marked fishing spot",
+      "SequenceIndex": 0,
+      "CanBeAutoCompleted": true,
+      "Type": "Interaction",
+      "Locations": [
+        {
+          "AnchorMesh": "/Game/ConZ_Files/Maps/The_Island/Landscape_B_0_2c.Landscape_B_0_2c:PersistentLevel.SM_doubleBenchD1HISMA.HierarchicalInstancedStaticMesh",
+          "FallbackTransform": "-682142.187500,-174083.000000,16244.017578|0.000000,-4.366091,0.000000|1.001000,1.001000,1.001000",
+          "VisibleMesh": "/Game/ConZ_Files/Models/Objects/Outdoor/oldBenchPack/Meshes/SM_doubleBenchD1.SM_doubleBenchD1",
+          "Instance": 3
+        }
+      ],
+      "MinNeeded": 1,
+      "MaxNeeded": 1,
+      "SpawnOnlyNeeded": true,
+      "WorldMarkerShowDistance": 100,
+      "LocationsShownOnMap": [
+        {
+          "Location": {
+            "X": -681979.812,
+            "Y": -174091.797,
+            "Z": 16336.113
+          },
+          "SizeFactor": 0.4
+        }
+      ]
+    },
+    {
+      "TrackingCaption": "Catch a Pike",
+      "SequenceIndex": 1,
+      "CanBeAutoCompleted": true,
+      "Type": "Fetch",
+      "DisablePurchaseOfRequiredItems": true,
+      "PlayerKeepsItems": false,
+      "RequiredItems": [
+        {
+          "AcceptedItems": [
+            "Fish_Pike"
+          ],
+          "RequiredNum": 1
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "AssociatedNpc": "Armorer",
+  "Tier": 2,
+  "Title": "Click. Clack. Silence.",
+  "Description": "A strange radio message has been circulating for days: Click. Clack. Pause. Then again. Not a word, just this rhythmic signal. Some say it's a code. Others think it's a nutcase with too much ammo. The Armorer wants you to investigate—and silence the beeping once and for all.",
+  "TimeLimitHours": 24.0,
+  "RewardPool": [
+    {
+      "CurrencyNormal": 1400,
+      "Fame": 10,
+      "Skills": [
+        {
+          "Skill": "Sniping",
+          "Experience": 2800
+        }
+      ]
+    }
+  ],
+  "Conditions": [
+    {
+      "TrackingCaption": "Eliminate an equipped NPC",
+      "SequenceIndex": 0,
+      "CanBeAutoCompleted": true,
+      "Type": "Elimination",
+      "Amount": 1,
+      "TargetCharacters": [
+        "ArmedNPC"
+      ]
+    },
+    {
+      "TrackingCaption": "Sabotage the radio",
+      "SequenceIndex": 1,
+      "CanBeAutoCompleted": true,
+      "Type": "Interaction",
+      "Locations": [
+        {
+          "AnchorMesh": "/Game/ConZ_Files/Maps/The_Island/Z_3_Rogoznica_03.Z_3_Rogoznica_03:PersistentLevel.SM_radiostation_117.StaticMeshComponent0",
+          "FallbackTransform": "157452.000000,-703696.250000,1162.669922|0.000000,-144.173508,0.000000|1.001000,1.001000,1.001000",
+          "VisibleMesh": "/Game/ConZ_Files/Models/Objects/Outdoor/Military/MilitaryFieldCamp/Meshes/SM_radiostation_4.SM_radiostation_4",
+          "Instance": 3
+        }
+      ],
+      "MinNeeded": 1,
+      "MaxNeeded": 1,
+      "SpawnOnlyNeeded": true,
+      "WorldMarkerShowDistance": 100,
+      "LocationsShownOnMap": [
+        {
+          "Location": {
+            "X": 157517.516,
+            "Y": -703756.812,
+            "Z": 1179.545
+          },
+          "SizeFactor": 0.3
+        }
+      ]
+    }
+  ]
+}

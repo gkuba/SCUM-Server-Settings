@@ -1,0 +1,37 @@
+{
+  "AssociatedNpc": "GeneralGoods",
+  "Tier": 1,
+  "Title": "Tomahawk test run",
+  "Description": "The general goods dealer has a customer with… let's say, unusual hobbies. The guy wants an axe—not for chopping, but for throwing. And not one from a catalog, but something that looks raw and hurts. You build the thing. And you'd better make sure it flies straight.",
+  "TimeLimitHours": 24.0,
+  "RewardPool": [
+    {
+      "CurrencyNormal": 410,
+      "Fame": 5,
+      "Skills": [
+        {
+          "Skill": "MeleeWeapons",
+          "Experience": 1800
+        }
+      ]
+    }
+  ],
+  "Conditions": [
+    {
+      "TrackingCaption": "Craft an Improvised tomahawk",
+      "SequenceIndex": 0,
+      "CanBeAutoCompleted": true,
+      "Type": "Fetch",
+      "DisablePurchaseOfRequiredItems": true,
+      "PlayerKeepsItems": false,
+      "RequiredItems": [
+        {
+          "AcceptedItems": [
+            "1H_Improvised_Tomahawk"
+          ],
+          "RequiredNum": 1
+        }
+      ]
+    }
+  ]
+}

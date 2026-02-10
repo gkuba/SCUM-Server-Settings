@@ -1,0 +1,74 @@
+{
+  "AssociatedNpc": "Doctor",
+  "Tier": 3,
+  "Title": "Human interface",
+  "Description": "A prisoner thought a chainsaw was the perfect tool to remove his BCU chip. Now he's missing half his shoulder – and the chainsaw is still lying blood-soaked in the woods. The doctor wants to secure such a chainsaw for future operations and wants you to check if there's another shoulder to be found at the site of the surgery.",
+  "TimeLimitHours": 24.0,
+  "RewardPool": [
+    {
+      "CurrencyNormal": 2900,
+      "Fame": 15,
+      "Skills": [
+        {
+          "Skill": "Awareness",
+          "Experience": 3600
+        }
+      ],
+      "TradeDeals": [
+        {
+          "Item": "Cigarettes",
+          "Price": 5,
+          "Amount": 2,
+          "Fame": 1
+        }
+      ]
+    }
+  ],
+  "Conditions": [
+    {
+      "TrackingCaption": "Collect a chainsaw",
+      "SequenceIndex": 0,
+      "CanBeAutoCompleted": true,
+      "Type": "Fetch",
+      "DisablePurchaseOfRequiredItems": true,
+      "PlayerKeepsItems": false,
+      "RequiredItems": [
+        {
+          "AcceptedItems": [
+            "Chainsaw"
+          ],
+          "RequiredNum": 1,
+          "MinAcceptedItemHealth": 5.0
+        }
+      ]
+    },
+    {
+      "TrackingCaption": "Examine the surgical site",
+      "SequenceIndex": 1,
+      "CanBeAutoCompleted": false,
+      "Type": "Interaction",
+      "Locations": [
+        {
+          "AnchorMesh": "/Game/ConZ_Files/Maps/The_Island/A_1_TV_Base_Entrance.A_1_TV_Base_Entrance:PersistentLevel.SM_Dead_Puppet_For_Bunkers_06_188.StaticMeshComponent0",
+          "FallbackTransform": "-351026.781250,-471192.750000,3672.738770|1.331183,-157.611969,8.719104|1.001000,1.001000,1.001000",
+          "VisibleMesh": "/Game/ConZ_Files/Models/Zombies/Dead_Puppets_For_Bunkers/Dead_Puppet_06/SM_Dead_Puppet_For_Bunkers_06.SM_Dead_Puppet_For_Bunkers_06",
+          "Instance": 188
+        }
+      ],
+      "MinNeeded": 1,
+      "MaxNeeded": 1,
+      "SpawnOnlyNeeded": true,
+      "WorldMarkerShowDistance": 100,
+      "LocationsShownOnMap": [
+        {
+          "Location": {
+            "X": -351036.5,
+            "Y": -471290.938,
+            "Z": 3774.393
+          },
+          "SizeFactor": 0.2
+        }
+      ]
+    }
+  ]
+}

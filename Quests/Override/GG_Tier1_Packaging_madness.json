@@ -1,0 +1,53 @@
+{
+  "AssociatedNpc": "GeneralGoods",
+  "Tier": 1,
+  "Title": "Packaging madness",
+  "Description": "A shipment has arrived and needs to be sent out, but the trader has run out of packaging material. You're supposed to find some – or improvise if necessary. The main thing is that the customer doesn't receive a dented can.",
+  "TimeLimitHours": 24.0,
+  "RewardPool": [
+    {
+      "CurrencyNormal": 440,
+      "Fame": 5,
+      "Skills": [
+        {
+          "Skill": "Survival",
+          "Experience": 2000
+        }
+      ]
+    }
+  ],
+  "Conditions": [
+    {
+      "TrackingCaption": "Collect 4 scraps of fabric, 1 rope and 1 piece of tape.",
+      "SequenceIndex": 0,
+      "CanBeAutoCompleted": true,
+      "Type": "Fetch",
+      "DisablePurchaseOfRequiredItems": true,
+      "PlayerKeepsItems": false,
+      "RequiredItems": [
+        {
+          "AcceptedItems": [
+            "Improvised_Plant_rope",
+            "Improvised_rope",
+            "Rope1"
+          ],
+          "RequiredNum": 1,
+          "MinAcceptedItemUses": 5
+        },
+        {
+          "AcceptedItems": [
+            "Rag_Stripes"
+          ],
+          "RequiredNum": 4
+        },
+        {
+          "AcceptedItems": [
+            "Duct_Tape"
+          ],
+          "RequiredNum": 1,
+          "MinAcceptedItemUses": 5
+        }
+      ]
+    }
+  ]
+}

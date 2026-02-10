@@ -1,0 +1,51 @@
+{
+  "AssociatedNpc": "Mechanic",
+  "Tier": 2,
+  "Title": "Looking for a glimmer of hope",
+  "Description": "The mechanic is currently working on a buggy that you can only find at night if you stumble across it. You are to bring him a working headlight – brand doesn't matter, as long as it shines brighter than a lighter.",
+  "TimeLimitHours": 24.0,
+  "RewardPool": [
+    {
+      "CurrencyNormal": 1200,
+      "Fame": 10,
+      "Skills": [
+        {
+          "Skill": "Aviation",
+          "Experience": 5000
+        }
+      ]
+    }
+  ],
+  "Conditions": [
+    {
+      "TrackingCaption": "Collect any headlight and bring it back to the dealer",
+      "SequenceIndex": 0,
+      "CanBeAutoCompleted": false,
+      "Type": "Fetch",
+      "DisablePurchaseOfRequiredItems": true,
+      "PlayerKeepsItems": false,
+      "RequiredItems": [
+        {
+          "AcceptedItems": [
+            "Cruiser_Headlight_Item",
+            "Dirtbike_Headlight_Item",
+            "Laika_Lights_FrontLeft",
+            "Laika_Lights_FrontRight",
+            "PortableWorkLight",
+            "Rager_Lights_FrontLeft",
+            "Rager_Lights_FrontRight",
+            "RIS_Headlight_Left_Item",
+            "RIS_Headlight_Right_Item",
+            "SportBike_Wind_Deflector_Headlight_Item",
+            "SportBike_Wind_Deflector_Street_Headlight_Item",
+            "Tractor_Door_Hood_Headlight_Left_Item",
+            "Tractor_Door_Hood_Headlight_Right_Item",
+            "WW_Lights_FrontLeft",
+            "WW_Lights_FrontRight"
+          ],
+          "RequiredNum": 1
+        }
+      ]
+    }
+  ]
+}

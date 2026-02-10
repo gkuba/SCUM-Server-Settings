@@ -1,0 +1,43 @@
+{
+  "AssociatedNpc": "Doctor",
+  "Tier": 2,
+  "Title": "Pulse 0 upon arrival",
+  "Description": "The doctor rarely speaks about his past, but today he was pale. An old colleague of his—a surgeon, presumed dead—was sighted in the wasteland. Not quite dead, not quite alive. If it's true, he's still wearing his old medical scrubs. Release him from his suffering.",
+  "TimeLimitHours": 24.0,
+  "RewardPool": [
+    {
+      "CurrencyNormal": 1000,
+      "Fame": 10,
+      "Skills": [
+        {
+          "Skill": "Medical",
+          "Experience": 2300
+        }
+      ]
+    }
+  ],
+  "Conditions": [
+    {
+      "TrackingCaption": "Kill a zombie in medical clothing at the hospital.",
+      "SequenceIndex": 0,
+      "CanBeAutoCompleted": true,
+      "Type": "Elimination",
+      "Amount": 1,
+      "TargetCharacters": [
+        "BP_Zombie_Hospital_Fat",
+        "BP_Zombie_Hospital_Muscle",
+        "BP_Zombie_Hospital_Normal"
+      ],
+      "LocationsShownOnMap": [
+        {
+          "Location": {
+            "X": -621906.812,
+            "Y": -145969.578,
+            "Z": 29662.484
+          },
+          "SizeFactor": 1.0
+        }
+      ]
+    }
+  ]
+}

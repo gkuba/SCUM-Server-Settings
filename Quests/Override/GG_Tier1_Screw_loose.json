@@ -1,0 +1,38 @@
+{
+	"AssociatedNPC": "GeneralGoods",
+	"Tier": 1,
+	"Title": "Screw loose",
+	"Description": "A shelf in the trader's warehouse collapsed. The last delivery of screws was... incomplete. You're supposed to get new ones – preferably before the roof collapses on his head.",
+	"RewardPool": [
+		{
+			"CurrencyNormal": 350,
+			"Fame": 5,
+			"Skills": [
+				{
+					"Skill": "Engineering",
+					"Experience": 2000
+				}
+			]
+		}
+	],
+	"Conditions": [
+		{
+			"Type": "Fetch",
+			"SequenceIndex": 0,
+			"CanBeAutoCompleted": false,
+			"TrackingCaption": "Obtain nails or screws from the surrounding area.",
+			"DisablePurchaseOfRequiredItems": true,
+			"PlayerKeepsItems": false,
+			"RequiredItems": [
+				{
+					"AcceptedItems": [
+						"Nails",
+						"Bolts"
+					],
+					"RequiredNum": 5
+				}
+			]
+		}
+	],
+	"TimeLimitHours": 24
+}

@@ -53,7 +53,7 @@
 		}
 	],
 	"QuantityMin": 1,
-	"QuantityMax": 2,
+	"QuantityMax": 1,
 	"AllowDuplicates": false,
 	"ShouldFilterItemsByZone": false,
 	"ShouldApplyLocationSpecificProbabilityModifier": false,

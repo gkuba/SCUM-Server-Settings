@@ -1,0 +1,65 @@
+{
+  "AssociatedNpc": "Mechanic",
+  "Tier": 3,
+  "Title": "Engines, myths and mechs",
+  "Description": "Rumor has it that injecting brake fluid into an engine would provide enough horsepower to outrun even a mechanic at eye level—provided the engine doesn't explode. Naturally, someone in the garage wants to test this immediately. You're tasked with finding the parts—and, while you're at it, observing a mechanic patrolling the test track at close range. Purely out of scientific interest.",
+  "TimeLimitHours": 24.0,
+  "RewardPool": [
+    {
+      "CurrencyNormal": 4000,
+      "Fame": 15,
+      "Skills": [
+        {
+          "Skill": "Running",
+          "Experience": 8000
+        }
+      ]
+    }
+  ],
+  "Conditions": [
+    {
+      "TrackingCaption": "Get some brake fluid",
+      "SequenceIndex": 0,
+      "CanBeAutoCompleted": true,
+      "Type": "Fetch",
+      "DisablePurchaseOfRequiredItems": true,
+      "PlayerKeepsItems": false,
+      "RequiredItems": [
+        {
+          "AcceptedItems": [
+            "Brake_Oil"
+          ],
+          "RequiredNum": 1
+        }
+      ]
+    },
+    {
+      "TrackingCaption": " Go to the test track and mark the workshop where the test can be carried out",
+      "SequenceIndex": 1,
+      "CanBeAutoCompleted": true,
+      "Type": "Interaction",
+      "Locations": [
+        {
+          "AnchorMesh": "/Game/ConZ_Files/Maps/The_Island/B_2_Airport_02_Int.B_2_Airport_02_Int:PersistentLevel.BP_Prison_Garage_INT_01_1.SM_ToolDesk_01 (ISMA)_InstancedStaticMesh",
+          "FallbackTransform": "-240208.062500,-34990.343750,35718.761719|0.000000,163.999649,0.000000|1.001000,1.001000,1.001000",
+          "VisibleMesh": "/Game/ConZ_Files/Models/Buildings/Prison/Objects/SM_ToolDesk_01.SM_ToolDesk_01",
+          "Instance": 1
+        }
+      ],
+      "MinNeeded": 1,
+      "MaxNeeded": 1,
+      "SpawnOnlyNeeded": true,
+      "WorldMarkerShowDistance": 0,
+      "LocationsShownOnMap": [
+        {
+          "Location": {
+            "X": -240168.375,
+            "Y": -34870.602,
+            "Z": 35811.336
+          },
+          "SizeFactor": 0.5
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "AssociatedNpc": "Banker",
+  "Tier": 1,
+  "Title": "Alternative payment methods",
+  "Description": "The banker confiscated a box of cigarettes – they were being touted as the currency of the future. Unfortunately, one of his interns smoked them all right away. Now you're supposed to get some more before someone else tries to pay with mushrooms.",
+  "TimeLimitHours": 24.0,
+  "RewardPool": [
+    {
+      "CurrencyNormal": 500,
+      "Fame": 5,
+      "Skills": [
+        {
+          "Skill": "Thievery",
+          "Experience": 1800
+        }
+      ]
+    }
+  ],
+  "Conditions": [
+    {
+      "TrackingCaption": "Collect a pack of cigarettes",
+      "SequenceIndex": 0,
+      "CanBeAutoCompleted": true,
+      "Type": "Fetch",
+      "DisablePurchaseOfRequiredItems": true,
+      "PlayerKeepsItems": false,
+      "RequiredItems": [
+        {
+          "AcceptedItems": [
+            "Cigarettes1",
+            "Cigarettes"
+          ],
+          "RequiredNum": 1,
+          "MinAcceptedItemUses": 2
+        }
+      ]
+    }
+  ]
+}

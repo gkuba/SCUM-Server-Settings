@@ -1,0 +1,55 @@
+{
+  "AssociatedNpc": "Doctor",
+  "Tier": 2,
+  "Title": "Faster than death",
+  "Description": "A survivor was allegedly attacked by a wild donkey. The doctor doesn't believe a word of it – but says the victim is slightly panicked and desperately needs some cheering up. Get something calming and make sure no more donkeys are running around. It's enough if you take care of one four-legged creature. The injury doesn't seem to have been caused by a donkey anyway...",
+  "TimeLimitHours": 24.0,
+  "RewardPool": [
+    {
+      "CurrencyNormal": 880,
+      "Fame": 10,
+      "Skills": [
+        {
+          "Skill": "Survival",
+          "Experience": 2400
+        }
+      ]
+    }
+  ],
+  "Conditions": [
+    {
+      "TrackingCaption": "Collect 1x Painkillers",
+      "SequenceIndex": 0,
+      "CanBeAutoCompleted": true,
+      "Type": "Fetch",
+      "DisablePurchaseOfRequiredItems": true,
+      "PlayerKeepsItems": false,
+      "RequiredItems": [
+        {
+          "AcceptedItems": [
+            "Painkillers_01",
+            "Painkillers_02",
+            "PainKillers_03"
+          ],
+          "RequiredNum": 1,
+          "MinAcceptedItemUses": 1
+        }
+      ]
+    },
+    {
+      "TrackingCaption": "Kill a donkey, goat, wild boar, horse, wolf or bear",
+      "SequenceIndex": 1,
+      "CanBeAutoCompleted": false,
+      "Type": "Elimination",
+      "Amount": 1,
+      "TargetCharacters": [
+        "BP_Bear2",
+        "BP_Boar",
+        "BP_Donkey2",
+        "BP_Goat2",
+        "BP_Horse2",
+        "BP_Wolf3"
+      ]
+    }
+  ]
+}
